@@ -69,7 +69,6 @@ PIGFACE		2025-09-18
 Raiders of Blackveil		2025-12-15
 Steel Judgment		2026-07-31
 I Have No Change		2027-12-31
-DEMONS' NIGHT FEVER		2026-10-22
 NOMIA		2026-05-31
 Tom Clancy’s Rainbow Six Tactics		2027-12-31
 No Man's Home		2025-12-12
@@ -85,11 +84,12 @@ SlashZero		2027-03-31
 HITMAN WOA - The Eminem vs. Slim Shady Pack		2025-12-01
 Phantom Blade Zero		2026-10-29
 Kugayama Shiori's Death Diary		2026-04-29
+7Trials		2027-06-30
 纤维		2026-12-15
 STRANGER THAN HEAVEN		2027-01-15
 Goat Simulator 3 – Buck to the Future Pack		2026-04-01
 Muv-Luv: Tactics Kalidasa at Nightmare		2027-12-31
-The Incentive Program		2027-03-31
+The Incentive Program		2027-12-31
 The End of Allegoria		2027-12-31
 Ravenswatch - Kintaro		2026-10-12
 Camp Whittlewood		2026-09-29
